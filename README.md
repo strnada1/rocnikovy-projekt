@@ -206,7 +206,10 @@
           <p>Kontrola původního vedení, izolace a stavu žil před samotnou úpravou a opravou.</p>
         </div>
         <div class="media-box">
-          <img src="7055.jpg" alt="Původní vodič uvnitř lampy" />
+        <a href="https://photos.google.com/u/0/photo/AF1QipNox-FE9iafgYDShFD3Yyx9AJgWRULRCogdPJb-?hl=cs" target="_blank" rel="noopener noreferrer">
+  <img src="7055.jpg" alt="Původní vodič uvnitř lampy" />
+</a>
+
         </div>
       </div>
     </section>
@@ -220,7 +223,10 @@
           <p>Úprava měděných žil a příprava pro bezpečné zaizolování spoje.</p>
         </div>
         <div class="media-box">
-          <img src="7056.jpg" alt="Příprava a spojení vodičů" />
+      <a href="https://photos.google.com/u/0/photo/AF1QipO-dlEjP9p2JKmfgCzlzRW92u9ZFsRuvUyQxMfV?hl=cs" target="_blank" rel="noopener noreferrer">
+
+</a>
+
         </div>
       </div>
     </section>
@@ -234,7 +240,8 @@
           <p>Oddělení a zaizolování jednotlivých vodičů tak, aby nedošlo ke kontaktu mezi nimi.</p>
         </div>
         <div class="media-box">
-          <img src="7057.jpg" alt="Izolace jednotlivých žil" />
+          <a href="https://photos.google.com/u/0/photo/AF1QipOR_Pi1YRS1rydw1UKQirZkhKXQCUJ1Uc_BQyw1?hl=cs" target="_blank" rel="noopener noreferrer">
+
         </div>
       </div>
     </section>
@@ -248,6 +255,7 @@
           <p>Dokončení izolačního ovinutí kabelového spoje a kontrola průchodu.</p>
         </div>
         <div class="media-box">
+         <a href="https://photos.google.com/u/0/photo/AF1QipOuw6TZ7-U19xZ8bP-xpORmpO7WikAwoYBZ6ppD?hl=cs" target="_blank" rel="noopener noreferrer">
           <img src="7058.jpg" alt="Finální zaizolování svazku" />
         </div>
       </div>
@@ -262,7 +270,7 @@
           <p>Upevnění vodičů pod šroubové svorky a odlehčení tahu v těle šňůrového vypínače.</p>
         </div>
         <div class="media-box">
-          <img src="7062.jpg" alt="Zapojení kabelu do vypínače" />
+           <a href="https://photos.google.com/u/0/photo/AF1QipNox-FE9iafgYDShFD3Yyx9AJgWRULRCogdPJb-?hl=cs" target="_blank" rel="noopener noreferrer">
         </div>
       </div>
     </section>
@@ -276,7 +284,7 @@
           <p>Připojení žil ke kontaktům zástrčky a kontrola mechanického zajištění kabelu.</p>
         </div>
         <div class="media-box">
-          <img src="7059.jpg" alt="Zapojení síťové vidlice" />
+         <a href="https://photos.google.com/u/0/photo/AF1QipPTGXicEHFET0ycUT80OOzkgp_sHnU8oU51qTZk?hl=cs" target="_blank" rel="noopener noreferrer">
         </div>
       </div>
     </section>
@@ -290,7 +298,7 @@
           <p>Uzavřená a zkontrolovaná vidlice připravená k zapojení do zásuvky.</p>
         </div>
         <div class="media-box">
-          <img src="7067.jpg" alt="Kompletní síťová vidlice" />
+          <a href="https://photos.google.com/u/0/photo/AF1QipMSDjAp3BihuBVLDRK7JSDzHwMaFIFUOTARrVbU?hl=cs" target="_blank" rel="noopener noreferrer">
         </div>
       </div>
     </section>
@@ -305,7 +313,7 @@
         </div>
         <div class="media-box">
           <video controls preload="metadata">
-            <source src="20261213_173431.mp4" type="video/mp4" />
+            <source src="https://photos.google.com/u/0/photo/AF1QipMYzvVvTB2nxkQ5jxjNpZPvYQGXk-ZMM2sPv5gL?hl=cs"video/mp4" />
             Váš prohlížeč nepodporuje přehrávání videa.
           </video>
         </div>
@@ -321,7 +329,7 @@
           <p>Rozsvícená lampa s vitrážovým stínidlem po dokončení opravy.</p>
         </div>
         <div class="media-box">
-          <img src="7068.jpg" alt="Rozsvícená lampa s vitrážovým stínidlem" />
+         <a href="https://photos.google.com/u/0/photo/AF1QipP4h5RgkzHEmtSTSkJnBvhYgh2ndu4XdHDJuBxY?hl=cs" target="_blank" rel="noopener noreferrer">
         </div>
       </div>
     </section>
